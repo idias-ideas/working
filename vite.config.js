@@ -6,7 +6,7 @@ import fs from 'fs';
 import { parseEnv } from 'node:util';
 import handlebars from 'handlebars';
 
-const pages = {"b3a85e9d-6cb6-4ec1-8dbf-4d9577ca3554-en":{"outputDir":"./","lang":"en","title":"","cacheVersion":6,"meta":[{"name":"twitter:card","content":"summary"},{"property":"og:type","content":"website"},{"name":"robots","content":"index, follow"}],"scripts":{"head":"\n","body":"\n"},"baseTag":{"href":"/","target":"_self"},"alternateLinks":[{"rel":"alternate","hreflang":"x-default","href":"https://713af4c9-7d41-45e7-a8a9-109a52601357.weweb-preview.io/"},{"rel":"alternate","hreflang":"en","href":"https://713af4c9-7d41-45e7-a8a9-109a52601357.weweb-preview.io/"}]}};
+const pages = {"b3a85e9d-6cb6-4ec1-8dbf-4d9577ca3554-en":{"outputDir":"./","lang":"en","title":"","cacheVersion":8,"meta":[{"name":"twitter:card","content":"summary"},{"property":"og:type","content":"website"},{"name":"robots","content":"index, follow"}],"scripts":{"head":"\n","body":"\n"},"baseTag":{"href":"/","target":"_self"},"alternateLinks":[{"rel":"alternate","hreflang":"x-default","href":"https://713af4c9-7d41-45e7-a8a9-109a52601357.weweb-preview.io/"},{"rel":"alternate","hreflang":"en","href":"https://713af4c9-7d41-45e7-a8a9-109a52601357.weweb-preview.io/"}]}};
 
 // Read the main HTML template
 const template = fs.readFileSync(path.resolve(__dirname, 'template.html'), 'utf-8');

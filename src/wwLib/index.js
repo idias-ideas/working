@@ -136,7 +136,7 @@ export default {
             const theme = wwLib.$store.getters['front/getTheme'];
              /* wwFront:start */
             // eslint-disable-next-line no-unreachable, no-undef
-            return theme === 'dark' ? {"0e485bd5-18dd-4e0c-8549-a57eb135320d":"#ff621f","5a7cffcd-3c72-430d-8d7b-445500fa40bd":"#0F172A","a9a879fe-b282-4404-8b39-a9938d44f05a":"#94A3B8","75df40db-535d-4234-b831-6539f6427441":"#3B82F6","2d448e5d-7608-4803-a2e2-432c4f1e42b2":"#1E293B","0da20604-a8bb-424a-b5d4-b0b4deaa0eb4":"#F8FAFC"} : {"0e485bd5-18dd-4e0c-8549-a57eb135320d":"#ff621f","5a7cffcd-3c72-430d-8d7b-445500fa40bd":"#F8FAFC","a9a879fe-b282-4404-8b39-a9938d44f05a":"#334155","75df40db-535d-4234-b831-6539f6427441":"#1E3A8A","2d448e5d-7608-4803-a2e2-432c4f1e42b2":"#FFFFFF","0da20604-a8bb-424a-b5d4-b0b4deaa0eb4":"#1E3A8A"};
+            return theme === 'dark' ? {"4e158bc1-1a0f-4b3c-ae49-70605e6edc53":"#F0CD05","0e485bd5-18dd-4e0c-8549-a57eb135320d":"#ff621f","5a7cffcd-3c72-430d-8d7b-445500fa40bd":"#0F172A","a9a879fe-b282-4404-8b39-a9938d44f05a":"#94A3B8","75df40db-535d-4234-b831-6539f6427441":"#3B82F6","2d448e5d-7608-4803-a2e2-432c4f1e42b2":"#1E293B","0da20604-a8bb-424a-b5d4-b0b4deaa0eb4":"#F8FAFC"} : {"4e158bc1-1a0f-4b3c-ae49-70605e6edc53":"#F0CD05","0e485bd5-18dd-4e0c-8549-a57eb135320d":"#ff621f","5a7cffcd-3c72-430d-8d7b-445500fa40bd":"#F8FAFC","a9a879fe-b282-4404-8b39-a9938d44f05a":"#334155","75df40db-535d-4234-b831-6539f6427441":"#112395","2d448e5d-7608-4803-a2e2-432c4f1e42b2":"#FFFFFF","0da20604-a8bb-424a-b5d4-b0b4deaa0eb4":"#112395"};
             /* wwFront:end */
         }),
         spacings:
@@ -147,7 +147,7 @@ export default {
         typographies:
          /* wwFront:start */
         // eslint-disable-next-line no-unreachable, no-undef
-        {"1d50326a-7514-49c3-8ddd-6d4290871a24":"400 18px/1.6 'Inter', sans-serif","07fdd4c6-5847-4312-8aad-1d8de54a16b5":"700 40px/48px 'Anton', sans-serif","8403de9f-aadf-4fc5-899b-b766078b7ad7":"700 64px/70px 'Anton', sans-serif","84b6d3a5-ecd1-4550-a61f-3f3dec05d70a":"700 18px/1.6 'Inter', sans-serif","d9d18465-810c-46f7-984c-1a51ac8fa2d9":"800 14px/1.6 'Inter', sans-serif"},
+        {"1d50326a-7514-49c3-8ddd-6d4290871a24":"400 18px/1.6 'Inter', sans-serif","07fdd4c6-5847-4312-8aad-1d8de54a16b5":"700 52px/60px 'DM Serif Display', serif","8403de9f-aadf-4fc5-899b-b766078b7ad7":"900 80px/88px 'Fraunces', serif","84b6d3a5-ecd1-4550-a61f-3f3dec05d70a":"700 18px/1.6 'Inter', sans-serif","d9d18465-810c-46f7-984c-1a51ac8fa2d9":"800 14px/1.6 'Inter', sans-serif"},
         /* wwFront:end */
         browser: computed(() => {
             const router = wwLib.manager ? wwLib.getEditorRouter() : wwLib.getFrontRouter();
